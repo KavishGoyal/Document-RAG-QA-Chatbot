@@ -1,0 +1,43 @@
+# Core Dependencies
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# LangChain & LangGraph
+langchain
+langchain-community
+langchain-groq
+langgraph
+langchain-postgres
+
+# Database & Vector Store
+psycopg2-binary
+pgvector
+sqlalchemy
+
+# PDF Processing
+pypdf
+pymupdf
+pdfplumber
+
+# Embeddings & ML
+sentence-transformers
+chromadb
+
+# MCP Integration
+mcp
+httpx
+
+# Frontend
+streamlit
+streamlit-chat
+
+# Utilities
+python-dotenv
+python-multipart
+redis
+celery
+
+# Monitoring
+prometheus-client
